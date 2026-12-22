@@ -1,5 +1,11 @@
 # 🛡️ Email Spam Detection System (Naive Bayes)
 
+[![Live App](https://img.shields.io/badge/Live%20Demo-Streamlit-FF4B4B?logo=streamlit&logoColor=white)](https://mail-spam-detector-nb.streamlit.app/)
+[![Python](https://img.shields.io/badge/Python-3.13-3776AB?logo=python&logoColor=white)](https://www.python.org/)
+[![Scikit-learn](https://img.shields.io/badge/Scikit--learn-1.7.2-F7931E?logo=scikitlearn&logoColor=white)](https://scikit-learn.org/)
+
+**Live Web App:** https://mail-spam-detector-nb.streamlit.app/
+
 A complete, ready-to-use, deployable **AI Lab Project** that classifies emails as **Spam** or **Legitimate (Ham)** using **text features, word frequencies (CountVectorizer / TF-IDF), and Naive Bayes**.
 
 Includes:
