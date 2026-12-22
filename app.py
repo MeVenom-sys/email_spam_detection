@@ -650,7 +650,7 @@ SAMPLE_EMAILS = {
     ),
     "📅 Work Meeting (Ham)": (
         "Project status meeting moved to Thursday 2:00 PM",
-        "Hi team, Please note that our weekly AI lab project review meeting has been rescheduled from "
+        "Hi team, Please note that our weekly product review meeting has been rescheduled from "
         "Wednesday to Thursday at 2:00 PM in Room 304. I have attached the updated slides and dataset "
         "notes. Let me know if you have any questions before the meeting. Best regards, Sarah.",
     ),
@@ -1021,15 +1021,15 @@ def page_batch(model, metrics):
         {
             "subject": [
                 "WIN FREE CASH NOW!!!",
-                "Lab meeting agenda for tomorrow",
+                "Q4 roadmap sync for tomorrow",
                 "Urgent: verify your account immediately",
-                "Updated syllabus and assignment deadline",
+                "Updated client proposal & review deadline",
             ],
             "body": [
                 "Click http://win-now.example.com to claim your $10,000 prize today!",
-                "Hi everyone, let's meet at 10 AM in Lab 2 to discuss our Naive Bayes results.",
+                "Hi everyone, let's meet at 10 AM in Conference Room B to review the Q4 metrics.",
                 "Your mailbox is suspended. Reply with your password to restore access immediately.",
-                "Please submit the Jupyter notebook before Friday 5 PM.",
+                "Please share your feedback on the attached proposal before Friday 5 PM.",
             ],
         }
     )
@@ -1378,12 +1378,12 @@ def page_about(metrics):
         st.markdown(
             f"""
             <div class="glass-panel">
-              <h4 style="margin-top:0;color:#C7D2FE;">Project Tech Stack</h4>
+              <h4 style="margin-top:0;color:#C7D2FE;">Technology Stack</h4>
               <ul style="color:#CBD5E1;font-size:0.9rem;line-height:1.7;">
                 <li><strong>Algorithm:</strong> {html.escape(metrics['best_model'])}</li>
                 <li><strong>Features:</strong> CountVectorizer &amp; TF-IDF (unigrams + bigrams)</li>
-                <li><strong>Lab Notebook:</strong> Jupyter (<code>email_spam_detection.ipynb</code>)</li>
-                <li><strong>Deployment:</strong> Streamlit Community Cloud (<code>app.py</code>)</li>
+                <li><strong>ML Pipeline:</strong> Python, NumPy, Pandas &amp; scikit-learn</li>
+                <li><strong>Web Platform:</strong> Streamlit Cloud (<code>app.py</code>)</li>
               </ul>
             </div>
             """,
@@ -1403,7 +1403,7 @@ def main():
               <div class="hero-icon-badge" style="width:40px;height:40px;border-radius:11px;">{SHIELD_SVG}</div>
               <div>
                 <div class="brand-title">Spam Shield AI</div>
-                <div class="brand-sub">Project 8 · AI Lab Course</div>
+                <div class="brand-sub">Email Security Intelligence</div>
               </div>
             </div>
             """,

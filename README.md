@@ -1,4 +1,4 @@
-# 🛡️ Email Spam Detection System (Naive Bayes)
+# 🛡️ Spam Shield AI — Email Spam Detection System
 
 [![Live App](https://img.shields.io/badge/Live%20Demo-Streamlit-FF4B4B?logo=streamlit&logoColor=white)](https://mail-spam-detector-nb.streamlit.app/)
 [![Python](https://img.shields.io/badge/Python-3.13-3776AB?logo=python&logoColor=white)](https://www.python.org/)
@@ -6,11 +6,11 @@
 
 **Live Web App:** https://mail-spam-detector-nb.streamlit.app/
 
-A complete, ready-to-use, deployable **AI Lab Project** that classifies emails as **Spam** or **Legitimate (Ham)** using **text features, word frequencies (CountVectorizer / TF-IDF), and Naive Bayes**.
+A real-time **Email Spam Detection Platform** powered by **Naive Bayes** and n-gram text feature extraction (`CountVectorizer` / `TF-IDF`), featuring explainable predictions, risk scoring, batch CSV classification, and a dark-mode analytics dashboard.
 
 Includes:
-- 📓 **Executed Jupyter Notebook** (`email_spam_detection.ipynb`) — Full EDA, word clouds, model comparison, Laplace smoothing tuning, confusion matrix, ROC curve, feature importance, error analysis, and unseen email testing.
-- 🌐 **Deployable Streamlit Web App** (`app.py`) — Real-time email classifier, word-level Naive Bayes explanation, batch CSV tester, performance dashboard, and "How It Works" page.
+- 🌐 **Interactive Web App** (`app.py`) — Real-time email scanner with SVG risk gauge, highlighted trigger tokens, word-level log-odds charts, batch CSV tester, and performance dashboard.
+- 📓 **Experimentation Notebook** (`email_spam_detection.ipynb`) — Full EDA, word clouds, model comparison, Laplace smoothing tuning, confusion matrix, ROC curve, feature importance, and error analysis.
 - ⚙️ **Reproducible Training Script** (`train_model.py`) — Trains & compares 4 Naive Bayes pipelines, saves the best model (`model/spam_classifier.joblib`), metrics (`model/metrics.json`), and charts (`outputs/*.png`).
 - 📊 **Bundled Labeled Dataset** (`data/spam_ham_dataset.csv`) — Real Enron-derived email spam/ham dataset (works 100% offline).
 
@@ -21,7 +21,7 @@ Includes:
 ```text
 email-spam-detection/
 ├── app.py                        # Deployable Streamlit web application
-├── email_spam_detection.ipynb    # Complete AI Lab Jupyter Notebook (with outputs)
+├── email_spam_detection.ipynb    # Model experimentation & evaluation notebook
 ├── train_model.py                # Reproducible training & evaluation script
 ├── text_utils.py                 # Shared text cleaning & diagnostic helpers
 ├── data/
@@ -52,7 +52,7 @@ python -m venv .venv
 pip install -r requirements-dev.txt
 ```
 
-### 2. Open the Jupyter Notebook (for your AI Lab)
+### 2. Open the Experimentation Notebook
 ```powershell
 jupyter notebook email_spam_detection.ipynb
 ```
@@ -87,7 +87,7 @@ Then open the URL shown in your terminal (usually `http://localhost:8501`).
    - **Repository:** `<your-username>/email-spam-detection`
    - **Branch:** `main`
    - **Main file path:** `app.py`
-5. Click **"Deploy!"** — Streamlit Community Cloud will automatically install `requirements.txt` and give you a public live URL to share with your professor!
+5. Click **"Deploy!"** — Streamlit Community Cloud will automatically install `requirements.txt` and publish your live URL.
 
 ---
 
@@ -99,5 +99,5 @@ Then open the URL shown in your terminal (usually `http://localhost:8501`).
 
 ---
 
-## License & Dataset Credit
-Built for educational use in an AI Lab course. Dataset: `spam_ham_dataset.csv` (Enron-derived labeled email spam/ham corpus).
+## Dataset Credit
+Dataset: `spam_ham_dataset.csv` (Enron-derived labeled email spam/ham corpus).
