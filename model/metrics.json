@@ -1,0 +1,375 @@
+{
+  "best_model": "MultinomialNB + CountVectorizer (alpha=0.05)",
+  "dataset": {
+    "total_emails": 4887,
+    "train_emails": 3909,
+    "test_emails": 978,
+    "ham_count": 3427,
+    "spam_count": 1460,
+    "ham_pct": 70.12,
+    "spam_pct": 29.88
+  },
+  "best_metrics": {
+    "model": "MultinomialNB + CountVectorizer (alpha=0.05)",
+    "cv_f1": 0.9642,
+    "accuracy": 0.9796,
+    "precision": 0.9595,
+    "recall": 0.9726,
+    "f1_score": 0.966,
+    "roc_auc": 0.9932
+  },
+  "confusion_matrix": [
+    [
+      674,
+      12
+    ],
+    [
+      8,
+      284
+    ]
+  ],
+  "classification_report": {
+    "Legitimate (Ham)": {
+      "precision": 0.9882697947214076,
+      "recall": 0.9825072886297376,
+      "f1-score": 0.9853801169590644,
+      "support": 686.0
+    },
+    "Spam": {
+      "precision": 0.9594594594594594,
+      "recall": 0.9726027397260274,
+      "f1-score": 0.9659863945578231,
+      "support": 292.0
+    },
+    "accuracy": 0.9795501022494888,
+    "macro avg": {
+      "precision": 0.9738646270904335,
+      "recall": 0.9775550141778825,
+      "f1-score": 0.9756832557584437,
+      "support": 978.0
+    },
+    "weighted avg": {
+      "precision": 0.9796679359315417,
+      "recall": 0.9795501022494888,
+      "f1-score": 0.9795897622134995,
+      "support": 978.0
+    }
+  },
+  "model_comparison": [
+    {
+      "model": "MultinomialNB + CountVectorizer",
+      "cv_f1": 0.9515,
+      "accuracy": 0.9765,
+      "precision": 0.9498,
+      "recall": 0.9726,
+      "f1_score": 0.9611,
+      "roc_auc": 0.9908
+    },
+    {
+      "model": "MultinomialNB + TF-IDF",
+      "cv_f1": 0.9429,
+      "accuracy": 0.9734,
+      "precision": 0.9375,
+      "recall": 0.976,
+      "f1_score": 0.9564,
+      "roc_auc": 0.9959
+    },
+    {
+      "model": "ComplementNB + TF-IDF",
+      "cv_f1": 0.9304,
+      "accuracy": 0.9703,
+      "precision": 0.9201,
+      "recall": 0.9863,
+      "f1_score": 0.9521,
+      "roc_auc": 0.9957
+    },
+    {
+      "model": "BernoulliNB + CountVectorizer",
+      "cv_f1": 0.924,
+      "accuracy": 0.9622,
+      "precision": 0.9443,
+      "recall": 0.9281,
+      "f1_score": 0.9361,
+      "roc_auc": 0.9913
+    }
+  ],
+  "roc_curve": {
+    "fpr": [
+      0.0,
+      0.0073,
+      0.0073,
+      0.0073,
+      0.0073,
+      0.0087,
+      0.0087,
+      0.0102,
+      0.0102,
+      0.0117,
+      0.0117,
+      0.0131,
+      0.0131,
+      0.0146,
+      0.0146,
+      0.016,
+      0.016,
+      0.0175,
+      0.0175,
+      0.0204,
+      0.0204,
+      0.0219,
+      0.0219,
+      0.0233,
+      0.0233,
+      0.0408,
+      0.0408,
+      0.3105,
+      0.3134,
+      0.3367,
+      0.3397,
+      0.8251,
+      1.0
+    ],
+    "tpr": [
+      0.0,
+      0.6849,
+      0.6884,
+      0.6952,
+      0.7158,
+      0.7158,
+      0.7295,
+      0.7295,
+      0.7568,
+      0.7568,
+      0.8185,
+      0.8185,
+      0.8801,
+      0.8801,
+      0.9144,
+      0.9144,
+      0.9281,
+      0.9281,
+      0.9829,
+      0.9829,
+      0.9897,
+      0.9897,
+      0.9932,
+      0.9932,
+      0.9966,
+      0.9966,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  "top_words": {
+    "spam_words": [
+      {
+        "word": "nbsp",
+        "score": 9.9705
+      },
+      {
+        "word": "td",
+        "score": 9.7964
+      },
+      {
+        "word": "nbsp nbsp",
+        "score": 9.6897
+      },
+      {
+        "word": "computron",
+        "score": 9.3662
+      },
+      {
+        "word": "width",
+        "score": 9.3029
+      },
+      {
+        "word": "pills",
+        "score": 9.2514
+      },
+      {
+        "word": "computron com",
+        "score": 9.1455
+      },
+      {
+        "word": "viagra",
+        "score": 9.027
+      },
+      {
+        "word": "looking statements",
+        "score": 9.0203
+      },
+      {
+        "word": "href",
+        "score": 9.0002
+      },
+      {
+        "word": "xp",
+        "score": 8.9001
+      },
+      {
+        "word": "href http",
+        "score": 8.9001
+      },
+      {
+        "word": "www computron",
+        "score": 8.8926
+      },
+      {
+        "word": "cialis",
+        "score": 8.8618
+      },
+      {
+        "word": "forward looking",
+        "score": 8.7973
+      },
+      {
+        "word": "soft",
+        "score": 8.7103
+      },
+      {
+        "word": "src",
+        "score": 8.7103
+      },
+      {
+        "word": "meds",
+        "score": 8.6542
+      },
+      {
+        "word": "src http",
+        "score": 8.6542
+      },
+      {
+        "word": "font size",
+        "score": 8.625
+      },
+      {
+        "word": "investment advice",
+        "score": 8.605
+      },
+      {
+        "word": "php",
+        "score": 8.5949
+      },
+      {
+        "word": "paliourg",
+        "score": 8.4873
+      },
+      {
+        "word": "td td",
+        "score": 8.4408
+      },
+      {
+        "word": "voip",
+        "score": 8.4288
+      }
+    ],
+    "ham_words": [
+      {
+        "word": "hou ect",
+        "score": 10.6002
+      },
+      {
+        "word": "enron",
+        "score": 10.5061
+      },
+      {
+        "word": "ect ect",
+        "score": 10.4785
+      },
+      {
+        "word": "meter",
+        "score": 9.5121
+      },
+      {
+        "word": "hpl",
+        "score": 9.4947
+      },
+      {
+        "word": "daren",
+        "score": 9.2447
+      },
+      {
+        "word": "enron enron",
+        "score": 8.9733
+      },
+      {
+        "word": "ect cc",
+        "score": 8.9067
+      },
+      {
+        "word": "mmbtu",
+        "score": 8.8809
+      },
+      {
+        "word": "corp enron",
+        "score": 8.8
+      },
+      {
+        "word": "cc subject",
+        "score": 8.658
+      },
+      {
+        "word": "xls",
+        "score": 8.6272
+      },
+      {
+        "word": "daren farmer",
+        "score": 8.5275
+      },
+      {
+        "word": "sitara",
+        "score": 8.4499
+      },
+      {
+        "word": "volumes",
+        "score": 8.4279
+      },
+      {
+        "word": "enron com",
+        "score": 8.4119
+      },
+      {
+        "word": "ena",
+        "score": 8.4038
+      },
+      {
+        "word": "pec",
+        "score": 8.2957
+      },
+      {
+        "word": "ect subject",
+        "score": 8.2774
+      },
+      {
+        "word": "farmer hou",
+        "score": 8.0177
+      },
+      {
+        "word": "teco",
+        "score": 7.8711
+      },
+      {
+        "word": "melissa",
+        "score": 7.7993
+      },
+      {
+        "word": "000 enron",
+        "score": 7.7874
+      },
+      {
+        "word": "pat",
+        "score": 7.7348
+      },
+      {
+        "word": "000 mmbtu",
+        "score": 7.7123
+      }
+    ]
+  },
+  "vocabulary_size": 15000
+}
